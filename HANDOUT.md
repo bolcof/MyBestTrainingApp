@@ -1,186 +1,186 @@
-# MyBestTrainingApp Handout
+# MyBestTrainingApp 引き継ぎ資料
 
-## Context
+## 背景
 
-This project is a personal-first Android training management app inspired by using BurnFit and wanting features that feel missing.
+このプロジェクトは、BurnFitを使う中で「こういう機能が足りない」と感じたことをきっかけにした、個人利用を第一に考えるAndroid向けトレーニング管理アプリです。
 
-The goal is not to clone BurnFit's system, assets, copy, data, screenshots, or brand. The goal is to build an original app that solves a similar workout logging problem, then adds a more useful training suggestion layer.
+目的は、BurnFitの仕組み、素材、文言、データ、スクリーンショット、ブランドをコピーすることではありません。似たワークアウト記録の課題を解決するオリジナルアプリを作り、さらに実用的なトレーニング提案レイヤーを追加することです。
 
-The owner is an Android user and wants at minimum to produce an APK. iOS support later would be nice, but Android comes first.
+オーナーはAndroidユーザーで、最低限APKを作れるところまで到達したいと考えています。将来的にiOS対応もできるとよいですが、まずはAndroidが優先です。
 
-## Product Direction
+## プロダクトの方向性
 
-The app should begin as a practical workout log and gradually become a conversational training advisor.
+アプリは、まず実用的なワークアウトログとして始め、徐々に会話型のトレーニングアドバイザーへ育てていく方針です。
 
-The most important desired feature is not generic AI menu generation. It is a coach-like dialogue that respects the user's existing training policy and uses actual logs to suggest adjustments.
+最も重要な機能は、一般的なAIメニュー生成ではありません。ユーザーがすでに持っているトレーニング方針を尊重し、実際のログを使って調整案を出す、コーチのような対話です。
 
-Core desired experience:
+中核となる体験:
 
-- The user already has a rough training policy.
-- The app reads recent training history.
-- The app estimates which body parts are likely fatigued or undertrained.
-- The app suggests accessory lifts, intensity, volume, or progression changes.
-- The user can discuss the suggestion conversationally.
-- The app can save the chosen plan back into the next workout or routine.
+- ユーザーには、すでに大まかなトレーニング方針がある。
+- アプリは直近のトレーニング履歴を読む。
+- アプリは疲労していそうな部位や、逆に不足していそうな部位を推定する。
+- アプリは補助種目、強度、ボリューム、進捗調整を提案する。
+- ユーザーはその提案について会話できる。
+- アプリは決定した内容を、次回のワークアウトやルーティンに保存できる。
 
-Example target interaction:
+目標となるやり取りの例:
 
-> User: Tomorrow is bench day. What accessories should I add?
+> ユーザー: 明日はベンチの日。補助種目は何を入れたらいい？
 >
-> App: In the last 7 days, chest has 8 hard sets, triceps 4 sets, front delts 6 sets. Back was high-RPE 3 days ago, but lats and upper back look relatively available. If the goal is bench improvement, I would not add more chest volume tomorrow. I suggest close-grip bench 3x6-8 @ RPE 8, seated row 3x10-12 @ RPE 7, and face pull 2x15.
+> アプリ: 直近7日では、胸がハードセット8、上腕三頭筋が4、フロントデルタが6です。背中は3日前に高RPEでしたが、広背筋と上背部は比較的余裕がありそうです。ベンチ改善が目的なら、明日は胸のボリュームをさらに増やさない方がよいです。クローズグリップベンチ 3x6-8 @ RPE 8、シーテッドロー 3x10-12 @ RPE 7、フェイスプル 2x15 を提案します。
 
-## Current Philosophy
+## 現在の思想
 
-Marketing upside is not the priority.
+マーケティング上の伸びしろは最優先ではありません。
 
-Priorities:
+優先順位:
 
-1. Useful for the owner.
-2. Every step must actually run.
-3. Avoid legal risk.
-4. Build independently, even if early UX references BurnFit heavily for personal study.
-5. Keep the app simple enough to maintain.
-6. If it later earns small side income, that is a bonus.
+1. オーナーにとって役に立つこと。
+2. すべてのステップが実際に動くこと。
+3. 法的リスクを避けること。
+4. 初期UXでは個人研究としてBurnFitを大きく参考にしても、開発自体は独立して行うこと。
+5. メンテナンスできる程度にシンプルに保つこと。
+6. 後で小さな副収入になれば、それはおまけとして考えること。
 
-Avoid building screens that look like progress but do not work. Every milestone should be usable and verified.
+動かないのに進捗があるように見える画面は作らないでください。各マイルストーンは、使える状態で検証されるべきです。
 
-## Legal And Safety Notes
+## 法務と安全に関するメモ
 
-This is not legal advice, but the working guideline is:
+これは法的助言ではありませんが、作業上の指針は以下です。
 
-- Functional categories can be similar to BurnFit.
-- Do not copy BurnFit's code, data, screenshots, images, videos, descriptions, store copy, app name, logo, or distinctive UI.
-- Early personal reference to BurnFit's UX is acceptable as product research.
-- Before public release, make visual identity, copy, information architecture, naming, and styling independent.
-- Do not describe the app publicly as "BurnFit clone", "BurnFit alternative", or "BurnFit style".
-- Do not scrape or import BurnFit data through unofficial methods.
-- Build the exercise database independently.
-- Use no form videos initially unless created or licensed.
+- 機能カテゴリがBurnFitと似ること自体は問題ありません。
+- BurnFitのコード、データ、スクリーンショット、画像、動画、説明文、ストア文言、アプリ名、ロゴ、特徴的なUIはコピーしないこと。
+- 初期段階で個人的にBurnFitのUXを参考にするのは、プロダクト研究として許容されます。
+- 公開前には、ビジュアルアイデンティティ、文言、情報設計、ネーミング、スタイリングを独立したものにすること。
+- 公に「BurnFit clone」「BurnFit alternative」「BurnFit style」と表現しないこと。
+- BurnFitのデータを非公式な方法でスクレイピングまたはインポートしないこと。
+- エクササイズデータベースは独立して作ること。
+- 最初はフォーム動画を使わないこと。使うなら自作またはライセンス済みのものにすること。
 
-For exercise guidance, avoid AI-generated motion video as a primary source because form accuracy matters. If exercise guides are added:
+エクササイズ指導については、フォームの正確性が重要なため、AI生成の動作動画を主要な情報源として使わないでください。エクササイズガイドを追加する場合:
 
-- Start with text-based guides.
-- Use trainer-reviewed content where possible.
-- Include setup, target muscles, steps, common mistakes, and safety notes.
-- Use AI only to rewrite or personalize reviewed content, not invent authoritative guidance.
+- まずはテキストベースのガイドから始める。
+- 可能であればトレーナー確認済みの内容を使う。
+- セットアップ、対象筋、手順、よくあるミス、安全上の注意を含める。
+- AIは確認済み内容のリライトやパーソナライズにのみ使い、権威ある指導内容をゼロから作らせない。
 
-## Competitive Notes
+## 競合メモ
 
-Android-focused competitors discussed:
+議論したAndroid中心の競合:
 
-| App | Position |
+| アプリ | 位置づけ |
 | --- | --- |
-| Hevy | Strong direct competitor: workout log, routines, graphs, 1RM, social, Wear OS |
-| JEFIT | Older feature-rich gym app: many exercises and plans, community, Wear OS |
-| Strong | Clean workout tracker with analysis and export |
-| FitNotes | Important Android reference: fast, lightweight, practical, local-first |
-| BurnFit | Benchmark: workout log, routines, analysis, body data, food log |
-| Gymwork | Suggestion/program-oriented |
-| Joint | Japanese beginner-friendly workout logging |
+| Hevy | 強い直接競合。ワークアウトログ、ルーティン、グラフ、1RM、ソーシャル、Wear OS |
+| JEFIT | 古くからある多機能ジムアプリ。多数の種目とプラン、コミュニティ、Wear OS |
+| Strong | クリーンなワークアウトトラッカー。分析とエクスポートあり |
+| FitNotes | 重要なAndroid参考例。速い、軽い、実用的、ローカルファースト |
+| BurnFit | ベンチマーク。ワークアウトログ、ルーティン、分析、身体データ、食事ログ |
+| Gymwork | 提案・プログラム志向 |
+| Joint | 日本語の初心者向けワークアウト記録 |
 
-Key takeaway:
+重要なまとめ:
 
-- Hevy is the broad feature competitor.
-- FitNotes is the practical Android UX competitor.
-- BurnFit is the starting reference because it is close to the owner's current workflow.
-- The intended app should become more like "FitNotes speed + Hevy/BurnFit analysis + conversational progression advisor".
+- Hevyは幅広い機能を持つ競合。
+- FitNotesは実用的なAndroid UXの競合。
+- BurnFitは、オーナーの現在のワークフローに近いため出発点の参考。
+- 目指すアプリは「FitNotesの速さ + Hevy/BurnFitの分析 + 会話型の進捗アドバイザー」に近いもの。
 
-## Feature Comparison Direction
+## 機能比較の方向性
 
-Useful feature columns for future comparison:
+今後比較するときに役立つ機能カラム:
 
-- Workout logging
-- Routines/plans
-- Analysis/graphs
+- ワークアウト記録
+- ルーティン/プラン
+- 分析/グラフ
 - 1RM/PR
-- Rest timer
-- Calendar
-- Exercise guide/video
-- Food logging
-- Body weight/body composition
+- レストタイマー
+- カレンダー
+- エクササイズガイド/動画
+- 食事記録
+- 体重/体組成
 - Wear OS
-- Sharing/social
-- CSV/backup
-- Offline support
+- 共有/ソーシャル
+- CSV/バックアップ
+- オフライン対応
 - RPE/RIR
-- Progression recommendations
-- Conversational advisor
+- 進捗提案
+- 会話型アドバイザー
 
-## Technology Decision
+## 技術選定
 
-Chosen stack: Flutter.
+選定スタック: Flutter。
 
-Reasons:
+理由:
 
-- Android APK output is straightforward.
-- Android and iOS are both supported.
-- Flutter is good for a personal productivity app with lots of custom UI.
-- Native capabilities can be added through plugins or platform channels later.
-- Better fit than Unity for camera, notifications, health integrations, forms, charts, and store app UI.
+- Android APKの出力がしやすい。
+- AndroidとiOSの両方に対応できる。
+- Flutterは、カスタムUIの多い個人向け生産性アプリに向いている。
+- 将来的にプラグインやプラットフォームチャネルでネイティブ機能を追加できる。
+- カメラ、通知、ヘルス連携、フォーム、チャート、ストアアプリ的なUIにはUnityより適している。
 
-Recommended initial stack:
+推奨初期スタック:
 
-| Area | Choice |
+| 領域 | 選択 |
 | --- | --- |
-| App | Flutter |
-| State management | Riverpod |
-| Routing | go_router |
-| Local database | SQLite via Drift |
-| Charts | fl_chart |
-| Dates/numbers | intl |
-| Notifications | flutter_local_notifications, later |
-| AI | Start rule-based, later call LLM through own backend |
-| Sync/auth | Defer; local-first initially |
+| アプリ | Flutter |
+| 状態管理 | Riverpod |
+| ルーティング | go_router |
+| ローカルDB | DriftによるSQLite |
+| チャート | fl_chart |
+| 日付/数値 | intl |
+| 通知 | flutter_local_notifications、後で追加 |
+| AI | 最初はルールベース、後で自前バックエンド経由でLLM呼び出し |
+| 同期/認証 | 後回し。最初はローカルファースト |
 
-Important:
+重要:
 
-- Do not put AI API keys in the APK.
-- If LLM is added, use app -> own backend/API -> LLM.
-- Start local-first to reduce privacy and infrastructure complexity.
+- AI APIキーをAPKに入れないこと。
+- LLMを追加する場合は、アプリ -> 自前バックエンド/API -> LLM の形にすること。
+- プライバシーとインフラの複雑さを減らすため、最初はローカルファーストで始めること。
 
-## Installed Development Environment
+## インストール済み開発環境
 
-The previous chat installed and verified the Flutter environment.
+前回のチャットでFlutter環境はインストールと検証済みです。
 
-`flutter doctor -v` reached "No issues found".
+`flutter doctor -v` は「No issues found」まで到達しました。
 
-Installed/verified:
+インストール/検証済み:
 
-| Tool | Status |
+| ツール | 状態 |
 | --- | --- |
 | Flutter | 3.44.0 |
 | Dart | 3.12.0 |
 | Android Studio | 2025.3.4.7 |
 | Android SDK | Android 36 / Build Tools 36.0.0 |
-| Android SDK licenses | Accepted |
-| Xcode | Present |
+| Android SDK licenses | 承認済み |
+| Xcode | あり |
 | CocoaPods | 1.16.2 |
 
-Android SDK path:
+Android SDKパス:
 
 ```text
 /Users/244cm265kg/Library/Android/sdk
 ```
 
-Flutter SDK path:
+Flutter SDKパス:
 
 ```text
 /usr/local/share/flutter
 ```
 
-Current repo path:
+現在のrepoパス:
 
 ```text
 /Users/244cm265kg/Documents/Develop/MyBestTrainingApp
 ```
 
-At the time of handoff, the repo appeared empty except for Git metadata.
+引き継ぎ時点では、repoはGitメタデータ以外ほぼ空のようでした。
 
-## Verification Policy
+## 検証ポリシー
 
-Do not proceed with large non-working chunks.
+大きな「動かない塊」を作ったまま進めないこと。
 
-At the end of each meaningful step, run:
+意味のあるステップの終わりには、以下を実行します。
 
 ```bash
 flutter analyze
@@ -188,37 +188,37 @@ flutter test
 flutter build apk --debug
 ```
 
-When an emulator or device is available:
+エミュレーターまたは実機が使える場合:
 
 ```bash
 flutter devices
 flutter run -d <device_id>
 ```
 
-Debug APK output:
+Debug APKの出力先:
 
 ```text
 build/app/outputs/flutter-apk/app-debug.apk
 ```
 
-PC-based Android preview:
+PC上でのAndroidプレビュー:
 
-- Best: Android Emulator from Android Studio Device Manager.
-- Highest fidelity: USB Android real device.
-- Quick rough preview only: Chrome or macOS desktop target.
+- 最良: Android Studio Device ManagerのAndroid Emulator。
+- 最も実機に近い: USB接続したAndroid実機。
+- ざっくり確認のみ: ChromeまたはmacOS desktop target。
 
-Recommended emulator:
+推奨エミュレーター:
 
-- Pixel 8 / Android 16 API 36, or
-- Pixel 6a if lighter performance is needed.
+- Pixel 8 / Android 16 API 36、または
+- 軽さが必要ならPixel 6a。
 
-## Implementation Roadmap
+## 実装ロードマップ
 
-The build should start from a working Android app and add features in small usable increments.
+開発は、動くAndroidアプリから始め、小さく使える単位で機能を追加していきます。
 
-### Step 0: Create Flutter Project
+### Step 0: Flutterプロジェクト作成
 
-In repo root:
+repoルートで:
 
 ```bash
 flutter create .
@@ -228,13 +228,13 @@ flutter test
 flutter build apk --debug
 ```
 
-If `flutter create .` complains because files exist, inspect first and avoid overwriting important files.
+`flutter create .` が既存ファイルのために警告する場合は、先に中身を確認し、重要なファイルを上書きしないようにします。
 
-### Step 1: App Shell
+### Step 1: アプリシェル
 
-Build the basic navigation shell.
+基本的なナビゲーションシェルを作ります。
 
-Suggested tabs:
+推奨タブ:
 
 - Today
 - History
@@ -242,18 +242,18 @@ Suggested tabs:
 - Analysis
 - Settings
 
-Verification:
+検証:
 
-- App launches on Android.
-- Tabs switch.
-- No placeholder-only dead ends except clearly empty states.
-- APK builds.
+- Androidでアプリが起動する。
+- タブが切り替わる。
+- 明確な空状態を除き、プレースホルダーだけの行き止まりを作らない。
+- APKがビルドできる。
 
-### Step 2: Local Data Model
+### Step 2: ローカルデータモデル
 
-Implement local SQLite/Drift models.
+SQLite/Driftのローカルモデルを実装します。
 
-Initial entities:
+初期エンティティ:
 
 - Exercise
 - WorkoutSession
@@ -263,7 +263,7 @@ Initial entities:
 - RoutineExercise
 - BodyPart
 
-Initial fields:
+初期フィールド:
 
 Exercise:
 
@@ -300,238 +300,222 @@ SetEntry:
 - isWarmup
 - createdAt
 
-Verification:
+検証:
 
-- Seed a small custom exercise list.
-- Insert/read sample workout data.
-- Unit test basic database insert/query.
-- APK builds.
+- 小さなカスタム種目リストをseedする。
+- サンプルのワークアウトデータをinsert/readする。
+- 基本的なDB insert/queryのユニットテストを書く。
+- APKがビルドできる。
 
-### Step 3: Today Workout Logging
+### Step 3: Today ワークアウト記録
 
-Make this actually usable in the gym.
+ジムで実際に使える状態にします。
 
-Core actions:
+中心アクション:
 
-- Start workout.
-- Add exercise.
-- Add set.
-- Edit weight/reps.
-- Save workout.
-- See previous set values when adding another set.
+- ワークアウト開始。
+- 種目追加。
+- セット追加。
+- 重量/回数の編集。
+- ワークアウト保存。
+- 次のセット追加時に前回セット値を見られる。
 
-Verification:
+検証:
 
-- Create a real workout.
-- Kill/reopen app and data remains.
-- APK builds.
+- 実際のワークアウトを作成する。
+- アプリを終了/再起動してもデータが残る。
+- APKがビルドできる。
 
-### Step 4: History
+### Step 4: 履歴
 
-Show previous workouts by date.
+過去のワークアウトを日付別に表示します。
 
-Core actions:
+中心アクション:
 
-- Open past workout.
-- See exercises and sets.
-- Edit or delete if needed.
+- 過去のワークアウトを開く。
+- 種目とセットを見る。
+- 必要なら編集または削除する。
 
-Verification:
+検証:
 
-- Log two workouts on different dates.
-- Confirm correct ordering and persistence.
-- APK builds.
+- 異なる日付で2つのワークアウトを記録する。
+- 正しい並び順と永続化を確認する。
+- APKがビルドできる。
 
-### Step 5: Routines
+### Step 5: ルーティン
 
-Build reusable training templates.
+再利用可能なトレーニングテンプレートを作ります。
 
-Core actions:
+中心アクション:
 
-- Create routine.
-- Add exercises.
-- Optional target sets/reps.
-- Start workout from routine.
+- ルーティン作成。
+- 種目追加。
+- 任意で目標セット/回数を設定。
+- ルーティンからワークアウト開始。
 
-Verification:
+検証:
 
-- Create "Bench Day".
-- Start it from Today.
-- Save resulting workout.
-- APK builds.
+- 「Bench Day」を作成する。
+- Todayから開始する。
+- 生成されたワークアウトを保存する。
+- APKがビルドできる。
 
 ### Step 6: RPE/RIR
 
-Add RPE/RIR to set entry.
+セット入力にRPE/RIRを追加します。
 
-Use this as a first-class field because it will power recommendations.
+これは将来の提案機能を支えるため、一級のフィールドとして扱います。
 
-Verification:
+検証:
 
-- Record RPE values.
-- History displays them.
-- Database persists them.
-- APK builds.
+- RPE値を記録する。
+- 履歴に表示される。
+- DBに永続化される。
+- APKがビルドできる。
 
-### Step 7: Analysis
+### Step 7: 分析
 
-Start simple.
+最初はシンプルに始めます。
 
-Initial analysis:
+初期分析:
 
-- Weekly total sets by body part.
-- Weekly total volume by exercise/body part.
-- Estimated 1RM by exercise.
-- Recent high-RPE exposure by body part.
+- 部位別の週間合計セット数。
+- 種目/部位別の週間合計ボリューム。
+- 種目別の推定1RM。
+- 部位別の直近高RPE負荷。
 
-Suggested estimated 1RM formula:
+推奨する推定1RMの式:
 
 ```text
 estimated1RM = weight * (1 + reps / 30)
 ```
 
-Do not overfit early.
+初期段階で過剰に作り込まないこと。
 
-Verification:
+検証:
 
-- Log sample workouts.
-- Analysis numbers match hand calculation.
-- APK builds.
+- サンプルワークアウトを記録する。
+- 分析数値が手計算と一致することを確認する。
+- APKがビルドできる。
 
-### Step 8: Rule-Based Next Set / Next Session Suggestions
+### Step 8: ルールベースの次セット/次セッション提案
 
-Start without LLM.
+LLMなしで始めます。
 
-Examples:
+例:
 
-- If last set target reps achieved and RPE <= 8, suggest +2.5kg next time.
-- If reps missed or RPE >= 9.5, suggest same weight or reduce volume.
-- If high RPE for same movement pattern appears repeatedly, suggest deload or accessory swap.
+- 最後のセットで目標回数を達成し、RPE <= 8なら、次回 +2.5kg を提案。
+- 回数を外した、または RPE >= 9.5 なら、同重量維持またはボリューム削減を提案。
+- 同じ動作パターンで高RPEが繰り返される場合、デロードまたは補助種目の入れ替えを提案。
 
-Verification:
+検証:
 
-- Create sample logs.
-- Suggestion output is deterministic and explainable.
-- Tests cover recommendation rules.
-- APK builds.
+- サンプルログを作る。
+- 提案出力が決定論的で説明可能であることを確認する。
+- 推薦ルールをテストでカバーする。
+- APKがビルドできる。
 
-### Step 9: Accessory Suggestions
+### Step 9: 補助種目提案
 
-Use logs to infer available body parts.
+ログを使って、使えそうな部位を推定します。
 
-Inputs:
+入力:
 
-- Recent sets by body part over 7/14 days.
-- Days since last trained.
-- Recent high-RPE sets.
-- User stated goal.
-- Current planned main lift.
+- 7日/14日の部位別直近セット数。
+- 最後に鍛えてからの日数。
+- 直近の高RPEセット。
+- ユーザーが述べた目標。
+- 現在予定しているメインリフト。
 
-Output:
+出力:
 
-- 2-4 accessory candidates.
-- Suggested sets/reps/RPE.
-- Reasoning based on logs.
+- 2〜4個の補助種目候補。
+- 推奨セット/回数/RPE。
+- ログに基づいた理由。
 
-Verification:
+検証:
 
-- Seed sample logs.
-- Confirm suggestions change when fatigue distribution changes.
-- APK builds.
+- サンプルログをseedする。
+- 疲労分布が変わると提案も変わることを確認する。
+- APKがビルドできる。
 
-### Step 10: Conversational Advisor
+### Step 10: 会話型アドバイザー
 
-Only after enough structured data exists.
+十分な構造化データができてから取り組みます。
 
-Initial version can be a local chat UI backed by deterministic summaries and canned/rule-based responses.
+初期版は、決定論的な要約と定型/ルールベース応答に支えられたローカルチャットUIで構いません。
 
-Later version:
+後の版:
 
-- Local app creates structured summary.
-- Backend calls LLM.
-- LLM receives only needed data.
-- Response includes explanation and proposed workout edits.
-- User can accept edits into routine/session.
+- ローカルアプリが構造化サマリーを作る。
+- バックエンドがLLMを呼ぶ。
+- LLMには必要なデータだけを渡す。
+- 応答には説明とワークアウト編集案を含める。
+- ユーザーは提案をワークアウト/ルーティンに反映できる。
 
-Verification:
+検証:
 
-- Conversation can reference actual log summary.
-- Accepting a suggestion changes the workout/routine.
-- No API keys in app.
-- APK builds.
+- 会話が実際のログ要約を参照できる。
+- 提案を承認するとワークアウト/ルーティンが変わる。
+- アプリ内にAPIキーを入れない。
+- APKがビルドできる。
 
-## Suggested Project Setup Commands
+## 推奨プロジェクトセットアップコマンド
 
-After creating the Flutter project:
+Flutterプロジェクト作成後:
 
 ```bash
 flutter pub add flutter_riverpod go_router drift sqlite3_flutter_libs path_provider path fl_chart intl uuid
 flutter pub add dev:drift_dev dev:build_runner
 ```
 
-Later:
+後で:
 
 ```bash
 flutter pub add flutter_local_notifications
 flutter pub add image_picker
 ```
 
-## UX Notes
+## UXメモ
 
-The owner can handle some UI direction. Early implementation can reference BurnFit heavily for personal workflow understanding, but should avoid direct copying before any public release.
+オーナーはある程度UIの方向性を判断できます。初期実装では個人ワークフロー理解のためにBurnFitを大きく参考にしてもよいですが、公開前に直接的なコピーは避けるべきです。
 
-Initial UX should prioritize:
+初期UXで優先すること:
 
-- Fast logging.
-- Minimal taps during workouts.
-- Clear previous set reference.
-- Easy routine start.
-- Easy RPE input.
-- Useful empty states.
-- Local-first trust.
+- 素早い記録。
+- ワークアウト中のタップ数を最小にする。
+- 前回セット参照がわかりやすい。
+- ルーティン開始が簡単。
+- RPE入力が簡単。
+- 役に立つ空状態。
+- ローカルファーストの安心感。
 
-Avoid:
+避けること:
 
-- Marketing landing screens.
-- Decorative UI that slows down logging.
-- Large non-functional dashboards.
-- Overly complex onboarding before logging works.
+- マーケティング用のランディング画面。
+- 記録を遅くする装飾的なUI。
+- 大きいだけで機能しないダッシュボード。
+- 記録が動く前の過剰に複雑なオンボーディング。
 
-## Naming
+## ネーミング
 
-`MyBestTrainingApp` is the repo name, not necessarily final product name.
+`MyBestTrainingApp` はrepo名であり、最終的なプロダクト名とは限りません。
 
-Use a temporary internal app name until branding matters.
+ブランディングが重要になるまでは、一時的な内部アプリ名を使います。
 
-Avoid names visually or phonetically close to BurnFit.
+BurnFitに見た目や響きが近い名前は避けます。
 
-## Immediate Next Action
+## 直近の次アクション
 
-Start in:
+以下から開始:
 
 ```text
 /Users/244cm265kg/Documents/Develop/MyBestTrainingApp
 ```
 
-Check status:
+状態確認:
 
 ```bash
 git status --short --branch
 rg --files
 ```
-
-If empty, create Flutter project:
-
-```bash
-flutter create .
-```
-
-Then verify:
-
-```bash
-flutter analyze
-flutter test
-flutter build apk --debug
-```
-
-After that, implement Step 1 app shell and repeat verification.
